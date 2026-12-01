@@ -1,0 +1,4 @@
+static const String configUrl =
+    'https://raw.githubusercontent.com/'
+    'production-sarman/BV-App/'
+    'main/config.json';
