@@ -1,4 +1,4 @@
-static const String configUrl =
-    'https://raw.githubusercontent.com/'
-    'production-sarman/BV-App/'
-    'main/config.json';
+{
+  "api_base_url": "https://casio-eat-languages-reflect.trycloudflare.com ",
+  "maintenance_message": ""
+}
